@@ -62,6 +62,50 @@
 				<a href="https://music.yandex.ru/artist/4622988">Слава КПСС</a>
 			</td>
 		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://music-avatars.music.yandex.net/get-music-content/10092855/64923b0b.a.27309719-1/100x100" alt="Катафалка">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/117219711">Катафалка</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4622988">Слава КПСС</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://music-avatars.music.yandex.net/get-music-content/10092855/64923b0b.a.27309719-1/100x100" alt="Карлики три">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/117219736">Карлики три</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4622988">Слава КПСС</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://music-avatars.music.yandex.net/get-music-content/10092855/64923b0b.a.27309719-1/100x100" alt="Курить и сдохнуть">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/117219737">Курить и сдохнуть</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4622988">Слава КПСС</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://music-avatars.music.yandex.net/get-music-content/10092855/64923b0b.a.27309719-1/100x100" alt="Кайфоград">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/117219738">Кайфоград</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4622988">Слава КПСС</a>
+			</td>
+		</tr>
 	</tbody>
 </table>
 
