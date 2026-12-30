@@ -1,0 +1,21 @@
+{
+    "$schema": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/list_v2.schema.json",
+    "sources": [
+        {
+            "supportedVersions": ">=2.0.0",
+            "tracks": {
+                "107970539": {
+                    "title": "Супервсратый Движ"
+                }
+            },
+            "artists": {},
+            "albums": {},
+            "tracksStorages": [
+                {
+                    "urlTemplate": "https://raw.githubusercontent.com/akullez/FCenz/refs/heads/main/tracks/%%",
+                    "trackIds": [107970539]
+                }
+            ]
+        }
+    ]
+}
