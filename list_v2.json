@@ -13,7 +13,13 @@
             "tracksStorages": [
                 {
                     "urlTemplate": "https://raw.githubusercontent.com/akullez/FCenz/refs/heads/main/tracks/%%",
-                    "trackIds": [107970539]
+                    "trackIds": [
+                        107970539,
+                        107970518,
+                        107970520,
+                        104798552,
+                        105333543
+                    ]
                 }
             ]
         }

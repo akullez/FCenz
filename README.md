@@ -18,6 +18,50 @@
 				<a href="https://music.yandex.ru/artist/4622988">Слава КПСС</a>, <a href="https://music.yandex.ru/artist/17571042">Мэйби Хмурый</a>
 			</td>
 		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://music-avatars.music.yandex.net/get-music-content/5413882/7e8583dd.a.23755687-1/100x100" alt="Диско-кактус">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/107970518">Диско-кактус</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4622988">Слава КПСС</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://music-avatars.music.yandex.net/get-music-content/5413882/7e8583dd.a.23755687-1/100x100" alt="Benzo">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/107970520">Benzo</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4622988">Слава КПСС</a>, <a href="https://music.yandex.ru/artist/6261305">Дима Бамберг</a>, <a href="https://music.yandex.ru/artist/4622993">BOOKER</a>, <a href="https://music.yandex.ru/artist/5356424">The Cold Dicks</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://music-avatars.music.yandex.net/get-music-content/5413882/7e8583dd.a.23755687-1/100x100" alt="Шизодискотека">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/104798552">Шизодискотека</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4622988">Слава КПСС</a>, <a href="https://music.yandex.ru/artist/5934411">DK</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://music-avatars.music.yandex.net/get-music-content/5413882/7e8583dd.a.23755687-1/100x100" alt="Mike Killer">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/105333543">Mike Killer</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4622988">Слава КПСС</a>
+			</td>
+		</tr>
 	</tbody>
 </table>
 
